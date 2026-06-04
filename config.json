@@ -1,0 +1,70 @@
+{
+  "ID_INTERNSHIP": 999001,
+  "NUMBER_OF_STUDENTS": 1000,
+  "MAX_SEMESTER": 11,
+  "INTERNATIONAL_PERCENTAGE": 0.2,
+  "ects_per_semester": [29.8, 54.7, 88.5, 121.1, 144.4, 168.1, 197.5, 215.6, 232.8, 248.1, 248.1],
+  "GRADE_AVERAGE": 2.6783737429682355,
+  "GRADE_SD": 0.5702689097051907,
+  "INTERNSHIP_AVG_START":  4.5,
+  "INTERNSHIP_SD_START": 1.0314812108672136,
+  "INTERNSHIP_DISTRIBUTION": [0, 2, 1, 52, 22, 4, 2, 3, 0, 0, 0],
+  "INTERNSHIP_COUNT": 86,
+
+  "baseDirectory": "D:/Users/Fabian/Documents/#FH/Bachelorarbeit/Files",
+    "fileNamesV1": {
+      "studentsCsv": "students_V1.csv",
+      "studentsJson": "students_V1.json",
+      "studentsCsvPlusOneSemester": "students_V1_plus_one_semester.csv",
+      "studentsJsonPlusOneSemester": "students_V1_plus_one_semester.json",
+      "studentsCsvTran": "students_V1_transformed.csv",
+      "studentsCsvTranMinusOne": "students_V1_transformed_minus_one_semester.csv",
+      "studentsCsvTranPlusOneMinusOneSemester": "students_V1_transformed_plus_one_minus_one_semester.csv",
+      "mockData": "MOCK_DATA.csv",
+      "modulePlan": "module_plan_bwi.json",
+      "moduleExtraFwpm": "extra_FWPM.json"
+  },
+    "fileNamesV2": {
+      "studentsCsv": "students_V2.csv",
+      "studentsJson": "students_V2.json",
+      "studentsCsvPlusOneSemester": "students_V2_plus_one_semester.csv",
+      "studentsCsvTran": "students_V2_transformed.csv",
+      "studentsCsvTranMinusOne": "students_V2_transformed_minus_one_semester.csv",
+      "studentsJsonPlusOneSemester": "students_V2_plus_one_semester.json",
+      "studentsCsvTranPlusOneMinusOneSemester": "students_V2_transformed_plus_one_minus_one_semester.csv",
+      "mockData": "MOCK_DATA.csv",
+      "modulePlan": "module_plan_bwi.json",
+      "moduleExtraFwpm": "extra_FWPM.json"
+  },
+  "presentationDirectory": "D:/Users/Fabian/Documents/#FH/Bachelorarbeit/Presentation",
+    "presentationV1": {
+      "studentsCsv": "students_V1.csv",
+      "studentsJson": "students_V1.json",
+      "studentsCsvPlusOneSemester": "students_V1_plus_one_semester.csv",
+      "studentsJsonPlusOneSemester": "students_V1_plus_one_semester.json",
+      "studentsCsvTran": "students_V1_transformed.csv",
+      "studentsCsvTranMinusOne": "students_V1_transformed_minus_one_semester.csv",
+      "studentsCsvTranPlusOneMinusOneSemester": "students_V1_transformed_plus_one_minus_one_semester.csv",
+      "mockData": "MOCK_DATA.csv",
+      "modulePlan": "module_plan_bwi.json",
+      "moduleExtraFwpm": "extra_FWPM.json"
+  },
+  "presentationV2": {
+      "studentsCsv": "students_V2.csv",
+      "studentsJson": "students_V2.json",
+      "studentsCsvPlusOneSemester": "students_V2_plus_one_semester.csv",
+      "studentsCsvTran": "students_V2_transformed.csv",
+      "studentsCsvTranMinusOne": "students_V2_transformed_minus_one_semester.csv",
+      "studentsJsonPlusOneSemester": "students_V2_plus_one_semester.json",
+      "studentsCsvTranPlusOneMinusOneSemester": "students_V2_transformed_plus_one_minus_one_semester.csv",
+      "mockData": "MOCK_DATA.csv",
+      "modulePlan": "module_plan_bwi.json",
+      "moduleExtraFwpm": "extra_FWPM.json"
+  },
+  "rawDataDirectory": "D:/Users/Fabian/Documents/#FH/Bachelorarbeit/Daten von Schleif",
+    "fileNamesData": {
+      "avgGrades": "avg_grades_per_student.txt",
+      "internshipStart": "praxis_semester.txt",
+      "mockData": "MOCK_DATA.csv"
+  }
+}

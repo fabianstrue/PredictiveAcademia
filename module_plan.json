@@ -1,0 +1,279 @@
+[
+    {
+        "creditPoints": 5.0,
+        "id": 204,
+        "internalName": "AWPM (BWI)",
+        "lpSemester": "1",
+        "moduleNumber": "99xxxxx",
+        "nameEnglish": "AWPM",
+        "rowInStudyPlan": 1
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 175,
+        "internalName": "undefined",
+        "lpSemester": "1",
+        "moduleNumber": "5000510",
+        "nameEnglish": "Basics of Economics",
+        "rowInStudyPlan": 1
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 163,
+        "internalName": "undefined",
+        "lpSemester": "1",
+        "moduleNumber": "5000420",
+        "nameEnglish": "Introduction to Computer Science and E-Commerce",
+        "rowInStudyPlan": 1
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 112,
+        "internalName": "undefined",
+        "lpSemester": "1",
+        "moduleNumber": "5000430",
+        "nameEnglish": "Introduction to Business Information Systems",
+        "rowInStudyPlan": 1
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 182,
+        "internalName": "undefined",
+        "lpSemester": "1",
+        "moduleNumber": "5000130",
+        "nameEnglish": "Programming I",
+        "rowInStudyPlan": 1
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 145,
+        "internalName": "undefined",
+        "lpSemester": "1",
+        "moduleNumber": "5000340",
+        "nameEnglish": "Mathematics I",
+        "rowInStudyPlan": 1
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 117,
+        "internalName": "undefined",
+        "lpSemester": "2",
+        "moduleNumber": "5001310",
+        "nameEnglish": "Databases",
+        "rowInStudyPlan": 2
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 144,
+        "internalName": "undefined",
+        "lpSemester": "2",
+        "moduleNumber": "5000610",
+        "nameEnglish": "Accountancy and Taxes",
+        "rowInStudyPlan": 2
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 205,
+        "internalName": "undefined",
+        "lpSemester": "2",
+        "moduleNumber": "5000220",
+        "nameEnglish": "Programming II",
+        "rowInStudyPlan": 2
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 131,
+        "internalName": "undefined",
+        "lpSemester": "2",
+        "moduleNumber": "5002020",
+        "nameEnglish": "Sales and production business",
+        "rowInStudyPlan": 2
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 119,
+        "lpSemester": "2",
+        "moduleNumber": "5000350",
+        "nameEnglish": "Mathematics II",
+        "rowInStudyPlan": 2
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 152,
+        "internalName": "undefined",
+        "lpSemester": "2",
+        "moduleNumber": "5000910",
+        "nameEnglish": "English for IT",
+        "rowInStudyPlan": 2
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 200,
+        "internalName": "undefined",
+        "lpSemester": "3",
+        "moduleNumber": "5000720",
+        "nameEnglish": "Management and Organisation",
+        "rowInStudyPlan": 3
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 166,
+        "internalName": "undefined",
+        "lpSemester": "3",
+        "moduleNumber": "5001110",
+        "nameEnglish": "Software Engineering",
+        "rowInStudyPlan": 3
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 156,
+        "internalName": "undefined",
+        "lpSemester": "3",
+        "moduleNumber": "5003230",
+        "nameEnglish": "IT Project Management",
+        "rowInStudyPlan": 3
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 122,
+        "internalName": "undefined",
+        "lpSemester": "3",
+        "moduleNumber": "5001710",
+        "nameEnglish": "Logistics",
+        "rowInStudyPlan": 3
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 185,
+        "internalName": "undefined",
+        "lpSemester": "3",
+        "moduleNumber": "5001900",
+        "nameEnglish": "IT Organisation and IT Performance Management",
+        "rowInStudyPlan": 3
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 172,
+        "lpSemester": "3",
+        "moduleNumber": "5001410",
+        "nameEnglish": "Data Communication",
+        "rowInStudyPlan": 3
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 208,
+        "internalName": "undefined",
+        "lpSemester": "4",
+        "moduleNumber": "5003220",
+        "nameEnglish": "Information and Technology Management",
+        "rowInStudyPlan": 4
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 231,
+        "internalName": "undefined",
+        "lpSemester": "4",
+        "moduleNumber": "5001010",
+        "nameEnglish": "Software Development Project",
+        "rowInStudyPlan": 4
+    },
+    {
+        "creditPoints": 25.0,
+        "id": 999001,
+        "internalName": "undefined",
+        "lpSemester": "5",
+        "moduleNumber": "",
+        "nameEnglish": "Internship",
+        "rowInStudyPlan": 5
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 999002,
+        "internalName": "undefined",
+        "lpSemester": "5",
+        "moduleNumber": "",
+        "nameEnglish": "Soft- and Professional Skills",
+        "rowInStudyPlan": 5
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 999003,
+        "internalName": "undefined",
+        "lpSemester": "6",
+        "moduleNumber": "",
+        "nameEnglish": "VT 1",
+        "rowInStudyPlan": 6
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 999004,
+        "internalName": "undefined",
+        "lpSemester": "6",
+        "moduleNumber": "",
+        "nameEnglish": "VT Seminar",
+        "rowInStudyPlan": 6
+    },
+    {
+        "creditPoints": 10.0,
+        "id": 999005,
+        "internalName": "undefined",
+        "lpSemester": "6",
+        "moduleNumber": "",
+        "nameEnglish": "Project",
+        "rowInStudyPlan": 6
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 999991,
+        "internalName": "undefined",
+        "lpSemester": "6",
+        "moduleNumber": "",
+        "nameEnglish": "FWPM 1",
+        "rowInStudyPlan": 6
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 999992,
+        "internalName": "undefined",
+        "lpSemester": "6",
+        "moduleNumber": "",
+        "nameEnglish": "FWPM 2",
+        "rowInStudyPlan": 6
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 999008,
+        "internalName": "undefined",
+        "lpSemester": "7",
+        "moduleNumber": "",
+        "nameEnglish": "VT 2",
+        "rowInStudyPlan": 7
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 999993,
+        "internalName": "undefined",
+        "lpSemester": "7",
+        "moduleNumber": "",
+        "nameEnglish": "FWPM 3",
+        "rowInStudyPlan": 7
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 999994,
+        "internalName": "undefined",
+        "lpSemester": "7",
+        "moduleNumber": "",
+        "nameEnglish": "FWPM 4",
+        "rowInStudyPlan": 7
+    },
+    {
+        "creditPoints": 15.0,
+        "id": 999009,
+        "internalName": "undefined",
+        "lpSemester": "7",
+        "moduleNumber": "",
+        "nameEnglish": "Bachelor thesis",
+        "rowInStudyPlan": 7
+    }
+]

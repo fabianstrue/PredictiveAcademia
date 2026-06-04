@@ -1,0 +1,48 @@
+[
+
+    {
+        "creditPoints": 5.0,
+        "id": 999995,
+        "internalName": "undefined",
+        "lpSemester": "3",
+        "moduleNumber": "",
+        "nameEnglish": "FWPM 5",
+        "rowInStudyPlan": 0
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 999996,
+        "internalName": "undefined",
+        "lpSemester": "6",
+        "moduleNumber": "",
+        "nameEnglish": "FWPM 6",
+        "rowInStudyPlan": 0
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 999997,
+        "internalName": "undefined",
+        "lpSemester": "2",
+        "moduleNumber": "",
+        "nameEnglish": "FWPM 7",
+        "rowInStudyPlan": 0
+    },
+    {
+        "creditPoints": 5.0,
+        "id": 999998,
+        "internalName": "undefined",
+        "lpSemester": "7",
+        "moduleNumber": "",
+        "nameEnglish": "FWPM 8",
+        "rowInStudyPlan": 0
+    },
+        {
+        "creditPoints": 5.0,
+        "id": 999999,
+        "internalName": "undefined",
+        "lpSemester": "6",
+        "moduleNumber": "",
+        "nameEnglish": "FWPM 9",
+        "rowInStudyPlan": 0
+    }
+]
